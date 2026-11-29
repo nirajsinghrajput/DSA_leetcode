@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0053-maximum-subarray) |
+| [0148-sort-list](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/nirajsinghrajput/DSA_leetcode/tree/main/0169-majority-element/) | Easy |
 ## Dynamic Programming
 |  |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0141-linked-list-cycle) |
+| [0148-sort-list](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0189-rotate-array) |
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0083-remove-duplicates-from-sorted-list](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0092-reverse-linked-list-ii](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0092-reverse-linked-list-ii) |
 | [0141-linked-list-cycle](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0141-linked-list-cycle) |
+| [0148-sort-list](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0148-sort-list) |
 | [0725-split-linked-list-in-parts](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0725-split-linked-list-in-parts) |
 | [0876-middle-of-the-linked-list](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/2181-merge-nodes-in-between-zeros) |
@@ -345,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/nirajsinghrajput/DSA_leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/nirajsinghrajput/DSA_leetcode/tree/main/0169-majority-element/) | Easy |
 | [0179-largest-number](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0179-largest-number) |
 | [0229-majority-element-ii](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0229-majority-element-ii) |
@@ -414,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0148-sort-list) |
 ## Tournament Sort
 |  |
 | ------- |
