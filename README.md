@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0724-find-pivot-index) |
 | [0792-number-of-matching-subsequences](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0792-number-of-matching-subsequences) |
+| [0848-shifting-letters](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0848-shifting-letters) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1470-shuffle-the-array](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/1470-shuffle-the-array) |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0771-jewels-and-stones](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0771-jewels-and-stones) |
 | [0792-number-of-matching-subsequences](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0792-number-of-matching-subsequences) |
+| [0848-shifting-letters](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0848-shifting-letters) |
 | [0856-score-of-parentheses](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/1021-remove-outermost-parentheses) |
@@ -328,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0724-find-pivot-index) |
+| [0848-shifting-letters](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0848-shifting-letters) |
 | [1480-running-sum-of-1d-array](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1991-find-the-middle-index-in-array](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/1991-find-the-middle-index-in-array) |
