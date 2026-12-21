@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2661-first-completely-painted-row-or-column](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/2661-first-completely-painted-row-or-column) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2942-find-words-containing-character](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/2942-find-words-containing-character) |
+| [2951-find-the-peaks](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/2951-find-the-peaks) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -310,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2443-sum-of-number-and-its-reverse](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/2443-sum-of-number-and-its-reverse) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2951-find-the-peaks](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/2951-find-the-peaks) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
