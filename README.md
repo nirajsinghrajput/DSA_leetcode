@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0283-move-zeroes) |
+| [0410-split-array-largest-sum](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0493-reverse-pairs) |
 | [0496-next-greater-element-i](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0152-maximum-product-subarray) |
 | [0392-is-subsequence](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0392-is-subsequence) |
+| [0410-split-array-largest-sum](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0410-split-array-largest-sum) |
 | [0678-valid-parenthesis-string](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0792-number-of-matching-subsequences](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0792-number-of-matching-subsequences) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -246,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0240-search-a-2d-matrix-ii](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0268-missing-number) |
+| [0410-split-array-largest-sum](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0704-binary-search) |
@@ -375,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0724-find-pivot-index) |
 | [0848-shifting-letters](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0848-shifting-letters) |
@@ -387,6 +391,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0011-container-with-most-water) |
 | [0179-largest-number](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0179-largest-number) |
+| [0410-split-array-largest-sum](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0410-split-array-largest-sum) |
 | [0678-valid-parenthesis-string](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
