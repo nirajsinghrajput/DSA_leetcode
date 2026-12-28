@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/nirajsinghrajput/DSA_leetcode/tree/main/0169-majority-element/) | Easy |
 | [0179-largest-number](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0189-rotate-array) |
+| [0217-contains-duplicate](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0268-missing-number) |
@@ -352,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/nirajsinghrajput/DSA_leetcode/tree/main/0169-majority-element/) | Easy |
+| [0217-contains-duplicate](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0383-ransom-note) |
@@ -446,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/nirajsinghrajput/DSA_leetcode/tree/main/0169-majority-element/) | Easy |
 | [0179-largest-number](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0179-largest-number) |
+| [0217-contains-duplicate](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0268-missing-number) |
 | [0792-number-of-matching-subsequences](https://github.com/nirajsinghrajput/DSA_leetcode/tree/master/0792-number-of-matching-subsequences) |
